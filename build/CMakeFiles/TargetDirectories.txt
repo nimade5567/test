@@ -1,0 +1,5 @@
+/Users/jyh/Desktop/Qt/test5/build/CMakeFiles/test5.dir
+/Users/jyh/Desktop/Qt/test5/build/CMakeFiles/edit_cache.dir
+/Users/jyh/Desktop/Qt/test5/build/CMakeFiles/rebuild_cache.dir
+/Users/jyh/Desktop/Qt/test5/build/CMakeFiles/test5_autogen_timestamp_deps.dir
+/Users/jyh/Desktop/Qt/test5/build/CMakeFiles/test5_autogen.dir
